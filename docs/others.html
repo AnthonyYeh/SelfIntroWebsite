@@ -1,68 +1,115 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>I'm Anthony!</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anthony Yeh — Hobbies, personal projects, NASA Space School, and family.">
+  <title>Anthony Yeh | Others</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body style="margin:20px">
-  <style>
-    body {
-        margin: 0;
-        font-family: Arial, sans-serif;
-    }
-    .navbar {
-        display: flex;
-        background-color: #333;
-        overflow: hidden;
-    }
-    .navbar a {
-        flex: 1;
-        text-align: center;
-        padding: 10px 0px;
-        text-decoration: none;
-        color: white;
-        font-size: 17px;
-        transition: background-color 0.3s;
-    }
-    .navbar a:hover {
-      background-color: #756f6f;
-        color: black;
-    }
-</style>
-<div class="navbar">
-  <a href="index.html">About Me</a>
-  <a href="STEM.html">STEM</a>
-  <a href="art.html">Art</a>
-  <a href="debate&speech.html">Debate & Speech</a>
-  <a href="global.html">Global Exchange</a>
-  <a href="socialservice.html">Social Service</a>
-  <a href="internship.html">Internship</a>
-  <a href="others.html">Others</a>
-</div>
-<dl>
-    
-   
-    
-    <dt><b>Hobbies apart from STEM include long distance swimming, clarinet & chess</b></dt>
-    <dd><img src="chess.jpg" height="200" width="300" > </dd>
-    <br>
-    <dt><b>2024 Distinguished Class Leader</b></dt>
-    <dd><img src="disclassleader.jpg" height="200" width="300"></dd>
-    <br>
-    <dt><b>HASSE NASA Junior Space School, Houston Texas (2017)</b></dt>
-    <dd><img src="spcmp1.jpg" height="300" width="200"> <img src="spcmp2.jpg" height="300" width="200"> <img src="spcmp3.jpg" height="300" width="450"> <img src="spcmp4.jpg" height="300" width="450"> <img src="spcert.jpg" height="300" width="400"></dd>
-    <br>
-    <dt><b>My family❤️</b></dt>
-    <dd><img src="f1.jpg" width="250" height="300"> <img src="f2.jpg" width="450" height="300"> <img src="f3.jpg" width="450" height="300"> <img src="f4.jpg" width="450" height="300"></dd>
-    <br>
-    <dt><b>Interests & Hobbies</b></dt>
-    <dd>
-      <b>STEM:</b> Soft robotics, biomedical devices, assistive robotic systems, computational imaging, sensor-based modeling, embedded hardware, high-performance computing.<br><br>
-      <b>Other Interests:</b> Long distance swimming, clarinet & chamber music, chess, Boy Scouts, art & design, debate & public speaking.<br><br>
-      <b>Personal Projects:</b> Autonomous Underwater Vehicle (in progress, Summer 2026 - Present), HydroWatch (HackMIT 2026 - Arduino UNO Q flood-alert node using ML to predict flood probability from time-of-flight water-level sensing, NASA GPM precipitation data, and forecast data), Pest Annihilator (Spring 2024 - pest-detection robot with ESP32-CAM and Arduino), Legged Robot Shaped Like Giratina (Oct 2022 - Jan 2023 - designed in Onshape, modeled leg mechanisms in Linkage, built working robot with two DC gear motors).
-    </dd>
-    <br>
-  </dl>
-<br>
-<p1>&nbsp;&nbsp;&nbsp;&nbsp;<b>Contact:</b> Email: aayeh29@colby.edu | Phone: +1 207-314-9666 | GitHub: <a href="https://github.com/aayeh29-arch">aayeh29-arch</a> | Portfolio: <a href="https://anthonyyeh.github.io/SelfIntroWebsite/">anthonyyeh.github.io/SelfIntroWebsite</a></p1>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">Anthony Yeh</a>
+    <nav class="nav">
+      <a href="index.html">About</a>
+      <a href="STEM.html">STEM</a>
+      <a href="art.html">Art</a>
+      <a href="debate&amp;speech.html">Debate &amp; Speech</a>
+      <a href="global.html">Global Exchange</a>
+      <a href="socialservice.html">Social Service</a>
+      <a href="internship.html">Internship</a>
+      <a href="others.html" class="active">Others</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" style="padding-bottom:28px">
+    <div class="container">
+      <p class="eyebrow">Beyond the Resume</p>
+      <h1>Others</h1>
+      <p class="lead">Hobbies, personal projects, Space School, and the people who matter most.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:12px">
+    <div class="container">
+      <div class="grid grid-2">
+        <article class="card">
+          <p class="meta">Hobbies</p>
+          <h3 class="card-title">Swimming, Clarinet &amp; Chess</h3>
+          <p>Hobbies apart from STEM include long distance swimming, clarinet &amp; chess.</p>
+          <div class="media-row">
+            <img src="chess.jpg" alt="Chess">
+          </div>
+        </article>
+        <article class="card">
+          <p class="meta">2024</p>
+          <h3 class="card-title">Distinguished Class Leader</h3>
+          <div class="media-row">
+            <img src="disclassleader.jpg" alt="2024 Distinguished Class Leader">
+          </div>
+        </article>
+      </div>
+
+      <article class="card" style="margin-top:20px">
+        <p class="meta">2017 · Houston, Texas</p>
+        <h3 class="card-title">HASSE NASA Junior Space School</h3>
+        <div class="gallery">
+          <img src="spcmp1.jpg" alt="NASA Space School">
+          <img src="spcmp2.jpg" alt="NASA Space School">
+          <img src="spcmp3.jpg" alt="NASA Space School">
+          <img src="spcmp4.jpg" alt="NASA Space School">
+          <img src="spcert.jpg" alt="NASA Space School certificate">
+        </div>
+      </article>
+
+      <article class="card" style="margin-top:20px">
+        <p class="meta">Family</p>
+        <h3 class="card-title">My Family ❤️</h3>
+        <div class="gallery">
+          <img src="f1.jpg" alt="Family photo">
+          <img src="f2.jpg" alt="Family photo">
+          <img src="f3.jpg" alt="Family photo">
+          <img src="f4.jpg" alt="Family photo">
+        </div>
+      </article>
+
+      <article class="card" style="margin-top:20px">
+        <p class="meta">Interests &amp; Hobbies</p>
+        <h3 class="card-title">What I'm Into</h3>
+        <p><strong>STEM:</strong> Soft robotics, biomedical devices, assistive robotic systems, computational imaging, sensor-based modeling, embedded hardware, high-performance computing.</p>
+        <p><strong>Other Interests:</strong> Long distance swimming, clarinet &amp; chamber music, chess, Boy Scouts, art &amp; design, debate &amp; public speaking.</p>
+        <p><strong>Personal Projects:</strong> Autonomous Underwater Vehicle (in progress, Summer 2026 – Present), HydroWatch (HackMIT 2026 – Arduino UNO Q flood-alert node using ML to predict flood probability from time-of-flight water-level sensing, NASA GPM precipitation data, and forecast data), Pest Annihilator (Spring 2024 – pest-detection robot with ESP32-CAM and Arduino), Legged Robot Shaped Like Giratina (Oct 2022 – Jan 2023 – designed in Onshape, modeled leg mechanisms in Linkage, built working robot with two DC gear motors).</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="callout">
+        <h3 class="card-title">Contact</h3>
+        <p style="margin:0">
+          <strong>Email:</strong> <a href="mailto:aayeh29@colby.edu">aayeh29@colby.edu</a> ·
+          <strong>Phone:</strong> +1 207-314-9666<br>
+          <strong>GitHub:</strong> <a href="https://github.com/aayeh29-arch" target="_blank" rel="noopener">aayeh29-arch</a> ·
+          <strong>Portfolio:</strong> <a href="https://anthonyyeh.github.io/SelfIntroWebsite/">anthonyyeh.github.io/SelfIntroWebsite</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© 2026 Anthony Yeh</p>
+    <p><a href="mailto:aayeh29@colby.edu">aayeh29@colby.edu</a> · <a href="https://github.com/aayeh29-arch" target="_blank" rel="noopener">GitHub</a></p>
+  </div>
+</footer>
+
 </body>
 </html>

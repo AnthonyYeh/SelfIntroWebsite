@@ -1,83 +1,96 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>I'm Anthony!</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anthony Yeh — Art, design competitions, and gallery.">
+  <title>Anthony Yeh | Art</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body style="margin:20px">
-  <style>
-    body {
-        margin: 0;
-        font-family: Arial, sans-serif;
-    }
-    .navbar {
-        display: flex;
-        background-color: #333;
-        overflow: hidden;
-    }
-    .navbar a {
-        flex: 1;
-        text-align: center;
-        padding: 10px 0px;
-        text-decoration: none;
-        color: white;
-        font-size: 17px;
-        transition: background-color 0.3s;
-    }
-    .navbar a:hover {
-      background-color: #756f6f;
-        color: black;
-    }
-</style>
-<div class="navbar">
-  <a href="index.html">About Me</a>
-  <a href="STEM.html">STEM</a>
-  <a href="art.html">Art</a>
-  <a href="debate&speech.html">Debate & Speech</a>
-  <a href="global.html">Global Exchange</a>
-  <a href="socialservice.html">Social Service</a>
-  <a href="internship.html">Internship</a>
-  <a href="others.html">Others</a>
-</div>
-<br>
-<t1>Competitions & Art Projects:</t1>
-<br>
-<dl>
-  <dt>Third place, Visual Arts - Design, Department of Education, Taipei City Government (2017)</dt><br>
-  <dt>First prize, Visual Arts - Design, Taipei Municipal Jian An Elementary School (2017)</dt><br>
-  <dt>Gold Medal, Arts Competition, Taipei Municipal Jian An Elementary School (2016)</dt><br>
-  <dt>Second place, Comic Design, Department of Education, Taipei City Government (2016)</dt><br>
-  <dt>Top prize, Comic Design, Taipei Municipal Jian An Elementary School (2016)</dt><br>
-  <dt>Honorable Mentioned, Visual Arts - Design, Department of Education, Taipei City Government (2015)</dt><br>
-  <dt>Top prize, Visual Arts - Design, Taipei Municipal Jian An Elementary School (2015)</dt><br>
-  <dt>Excellence Award, Arts and Humanities, Taipei Municipal Jian An Elementary School (2015)</dt>
-</dl>
+<body>
 
-<img src="GOAT.png" height="300">
-<img src="cows.png" height="300">
- <img src="alien.png" height="300">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">Anthony Yeh</a>
+    <nav class="nav">
+      <a href="index.html">About</a>
+      <a href="STEM.html">STEM</a>
+      <a href="art.html" class="active">Art</a>
+      <a href="debate&amp;speech.html">Debate &amp; Speech</a>
+      <a href="global.html">Global Exchange</a>
+      <a href="socialservice.html">Social Service</a>
+      <a href="internship.html">Internship</a>
+      <a href="others.html">Others</a>
+    </nav>
+  </div>
+</header>
 
+<main>
 
+  <section class="hero" style="padding-bottom:28px">
+    <div class="container">
+      <p class="eyebrow">Art &amp; Design</p>
+      <h1>Art</h1>
+      <p class="lead">Visual arts, comic design, and creative projects — a gallery of work alongside competition recognitions.</p>
+    </div>
+  </section>
 
+  <section class="section" style="padding-top:12px">
+    <div class="container">
+      <h2 class="section-title">Competitions &amp; Awards</h2>
+      <article class="card">
+        <ul class="list">
+          <li><strong>Third place</strong>, Visual Arts – Design, Department of Education, Taipei City Government (2017)</li>
+          <li><strong>First prize</strong>, Visual Arts – Design, Taipei Municipal Jian An Elementary School (2017)</li>
+          <li><strong>Gold Medal</strong>, Arts Competition, Taipei Municipal Jian An Elementary School (2016)</li>
+          <li><strong>Second place</strong>, Comic Design, Department of Education, Taipei City Government (2016)</li>
+          <li><strong>Top prize</strong>, Comic Design, Taipei Municipal Jian An Elementary School (2016)</li>
+          <li><strong>Honorable Mention</strong>, Visual Arts – Design, Department of Education, Taipei City Government (2015)</li>
+          <li><strong>Top prize</strong>, Visual Arts – Design, Taipei Municipal Jian An Elementary School (2015)</li>
+          <li><strong>Excellence Award</strong>, Arts and Humanities, Taipei Municipal Jian An Elementary School (2015)</li>
+        </ul>
+      </article>
+    </div>
+  </section>
 
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <h2 class="section-title">Gallery</h2>
+      <div class="gallery art">
+        <img src="GOAT.png" alt="Artwork">
+        <img src="cows.png" alt="Artwork">
+        <img src="alien.png" alt="Artwork">
+        <img src="calli.png" alt="Artwork">
+        <img src="atom.png" alt="Artwork">
+        <img src="sell.png" alt="Artwork">
+        <img src="markill.png" alt="Artwork">
+        <img src="cook.png" alt="Artwork">
+        <img src="monster.png" alt="Artwork">
+        <img src="uts.png" alt="Artwork">
+        <img src="dino.png" alt="Artwork">
+        <img src="sport.png" alt="Artwork">
+        <img src="robot.png" alt="Artwork">
+      </div>
+    </div>
+  </section>
 
-<img src="calli.png" height="300">
-<img src="atom.png" height="300">
-<img src="sell.png" height="300">
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="callout">
+        <h2 class="section-title" style="font-size:1.4rem">Art &amp; Music Interests</h2>
+        <p style="margin:0">I enjoy chamber music concerts, clarinet duets, and various arts productions. Music plays an important role in my life, and I've explored the intersection of music and AI through projects like the Music-to-Story Generation System.</p>
+      </div>
+    </div>
+  </section>
 
-<img src="markill.png" height="300" width="420">
+</main>
 
-<img src="cook.png" height="300">
-<img src="monster.png" height="300">
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© 2026 Anthony Yeh</p>
+    <p><a href="mailto:aayeh29@colby.edu">aayeh29@colby.edu</a> · <a href="https://github.com/aayeh29-arch" target="_blank" rel="noopener">GitHub</a></p>
+  </div>
+</footer>
 
-
-
-
-<img src="uts.png" height="300">
-<img src="dino.png" height="300">
-<img src="sport.png" height="300">
-<img src="robot.png" height="300">
-<br>
-<p1>&nbsp;&nbsp;&nbsp;&nbsp;<b>Art & Music Interests:</b> I enjoy chamber music concerts, clarinet duets, and various arts productions. Music plays an important role in my life, and I've explored the intersection of music and AI through projects like the Music-to-Story Generation System.
-</p1>
 </body>
 </html>

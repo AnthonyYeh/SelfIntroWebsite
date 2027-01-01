@@ -1,298 +1,345 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Self Intro</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anthony Yeh — STEM, research projects, publications, competitions, and technical skills.">
+  <title>Anthony Yeh | STEM &amp; Research</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body style="margin:20px">
-  <style>
-    body {
-        margin: 0;
-        font-family: Arial, sans-serif;
-    }
-    .navbar {
-        display: flex;
-        background-color: #333;
-        overflow: hidden;
-    }
-    .navbar a {
-        flex: 1;
-        text-align: center;
-        padding: 10px 0px;
-        text-decoration: none;
-        color: white;
-        font-size: 17px;
-        transition: background-color 0.3s;
-    }
-    .navbar a:hover {
-      background-color: #756f6f;
-        color: black;
-    }
-</style>
-<div class="navbar">
-  <a href="index.html">About Me</a>
-  <a href="STEM.html">STEM</a>
-  <a href="art.html">Art</a>
-  <a href="debate&speech.html">Debate & Speech</a>
-  <a href="global.html">Global Exchange</a>
-  <a href="socialservice.html">Social Service</a>
-  <a href="internship.html">Internship</a>
-  <a href="others.html">Others</a>
-</div>
-<br>
-<t1><b>Research Projects & Competitions:</b></t1>
-<dl>
-  <dt><b>2026 NeurIPS Workshop Paper: Alignment Without Binding (First Author)</b></dt>
-  <dd>
-    <div>
-    <div>
-      <img src="neurips2026_poster1.jpg" style="max-width: 30%; height: auto;"> <img src="neurips2026_atlanta.jpg" style="max-width: 30%; height: auto;"> <img src="neurips2026_poster2.jpg" style="max-width: 30%; height: auto;">
-      <br>
-     </div>
-    <div>&nbsp;&nbsp;&nbsp;&nbsp;<b>Anthony Yeh, Colby College</b> — "Alignment Without Binding: A Credit-Depth Threshold for Cross-Modal Transfer in Local Learning."
-      Accepted to the BabyVLM: Toward Developmentally Plausible Multimodal Systems workshop (and DevAI workshop) at the 40th Conference on Neural Information Processing Systems (NeurIPS 2026).
-      <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;<b>Abstract:</b> We train image and caption encoders from scratch with a symmetric InfoNCE coupling and vary a single knob, the per-layer credit depth d: how many blocks a local contrastive gradient reaches before a stop-gradient, from strictly per-layer credit (d=1) to backpropagation through the trunk (d=4). At 156M parameters, transfer is a step function of d. Strictly local credit fits the training coupling to the same 0.99 train latent retrieval criterion as the other local arms, yet it transfers only 1.10× held-out category precision@10 over a base rate of 8.1%. One more layer of reach recovers most of backpropagation's lift, and d=3,4 plateau. Across 156M, 330M and 0.70B parameters, we separate the cost of credit reach from the cost of one loss per block against a single global loss. We also find that caption density is the one data-side intervention that moves the coupling, raising lift from 2.26 to 4.35× across three seeds.
-      <br><br>
-      <b>Key findings:</b> One layer of credit reach is the threshold for cross-modal binding; beyond d=2, more reach adds nothing. The residual gap to backpropagation (+0.10 to +0.19 in lift) comes from per-block objectives, not credit truncation. A trunk frozen at random initialization transfers better than one trained under strictly local credit.
-      <br><a href="./alignment_without_binding_neurips2026.pdf" target="_blank" rel="noreferrer noopener">Read the paper (PDF)</a> | <a href="https://neurips.cc/">NeurIPS 2026</a><br></div>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">Anthony Yeh</a>
+    <nav class="nav">
+      <a href="index.html">About</a>
+      <a href="STEM.html" class="active">STEM</a>
+      <a href="art.html">Art</a>
+      <a href="debate&amp;speech.html">Debate &amp; Speech</a>
+      <a href="global.html">Global Exchange</a>
+      <a href="socialservice.html">Social Service</a>
+      <a href="internship.html">Internship</a>
+      <a href="others.html">Others</a>
+    </nav>
   </div>
-  </dd>
-<br>
-  <dt><b>2024 Intel® AI Global Impact Festival Country/Region/Territory Recognition for AI Projects</b></dt>
-  <dd><img src="intel2024.jpg" width="400" height="200"> <img src="Intelphoto2024.jpg" width="233" height="200"><br>&nbsp;&nbsp;&nbsp;&nbsp;For this year's Intel® AI Global Impact Festival, 
-    we designed a platform that enables users to have easy access to resources that allow them to acquire the needed skills for their most suitable jobs.
-    Here is how it would be used:
-    First, the user will take an aptitude test and find out the most suitable jobs for the user. The chatbot assistant on our platform will provide
-    you with consultation service about jobs, such as the average salary, workplace environment, job market, etc. It will recommend the most suitable
-    "courses" once you decide the job. The "courses" could be traditional videos or other LLMs using LoRAs and RAGs that can not only teach knowledge and skills,
-     but also provide 24/7 consultation service on the topic. By developing this platform, we aim to provide people with quality education, reduce poverty, and provide people with decent work and the economy with economic growth.
-     <br><a href="https://docs.google.com/presentation/d/1qxUFOy2mx6wfEEPEQYx3jUWbE0IFTWHphc4BL4oUXQ8/edit?usp=sharing">presentation ppt used</a><br><br><b>Social Impact: </b>Our mission is to reduce inequality and empower individuals by offering accessible resources for skill development and career advancement. Through this innovation, we aim to create more opportunities for personal and professional growth, and foster a more inclusive and equitable society.</dd>
-<br>
-  <dt><b>Raman/SERS Detection of Pollutant Molecules (Jun - Aug 2023)</b></dt>
-  <dd>
-    <div>
-    <div><img src="intel1.jpeg" width="200" height="200"> <img src="intel2.jpg" width="360" height="200"></div>
-    <div style="float:none;width: 50%;">&nbsp;&nbsp;&nbsp;&nbsp;Collaborated with an older student studying beetle-wing-templated PDMS substrates for surface-enhanced Raman spectroscopy; trained a CNN to classify Rhodamine 6G spectra at 99% accuracy.
-      Used OpenVINO for 8× faster edge inference; received the Country/Region/Territory Recognition Award for AI Projects, Intel AI Global Impact Festival.
-      <br><br>
-      <b>Social Impact: </b>Our mission is to contribute to scientific research, ensuring the sustainability of water resources through cutting-edge, efficient, and accurate water quality analysis.</div>
+</header>
 
-  </div></dd>
-<br>
-  <dt><b>Chest X-ray Disease Detection (Mar - Oct 2023)</b></dt>
-  <dd>
-    <img src="med.png" width="300" height="200"><br>
-    Trained CNN and Siamese networks on CXR8, using few-shot learning for diseases with limited labels; Honorable Mention, Taiwan National High School Medical Technology Creativity Competition.
-    <br><br>
-    <b>Social Impact: </b>We hope to speed up the diagnosis process for the trained diseases.
-    
-  </dd>
-<br>
-<dt><b>2024 Taiwan National High Performance Engineering Application Competition Honorable Mention Award</b></dt>
-<dd>
-  <div>
-  <div><img src="newhipac.jpg" width="300" height="200"><br>
-   </div>
-  <div>&nbsp;&nbsp;&nbsp;&nbsp;In this competition, we took on the challenge of using and optimizing high-performance computing for Plasma and Paticle Simulation, Nivida's HPC-Benchmarks, and reverse hashing with hashcat. We learned even more about distributed and high-performance computing in this experience.<br> <a href="https://docs.google.com/presentation/d/1M_yjeafQFqPrrjoBjgb5PMyViBXShwnqq5ve_3GVLLU/edit?usp=sharing">presentation ppt used</a><br></div>
-</div>
-</dd>
-<br>
-<dt><b>2024 Taipei City’s 57th Primary and Secondary School Science Exhibition Excellence Award</b></dt>
-<dd><img src="tpsci.jpg" width="300" height="200"><br><a href="./tpsf.pdf">certificate and poster used</a><br>We converted the "Music to Emotionally Similar Story" produced by the International Science Exhibition into emotionally similar music and stories,
-   and we achieved the story to emotionally similar music by fine-tuning the T5 model to convert the story into emotionally similar music's
-   description, and then converting that to music through Meta’s MusicGen model
-  <br><br>
-  <b>Social Impact: </b>By letting people suffering from ADHD and autism read stories with colorful pictures while listening to the music generated from these stories, it can act as a form of therapy for them.
-  
-  </dd>
-<br>
-<dt><b>2024 Taiwan International Science Fair  (Computer Science and Information Engineering) Fourth prize</b></dt>
-<dd>
-  
-  (includes students from all over the world, including USA, France, Japan, Korea, India, Turkey, Brasil, etc.)<br>
-  
+<main>
 
-  <img src="tisf1.jpg" style="max-width: 45%;height: auto;"> <img src="tisf2.jpg" style="max-width: 45%;height: auto;">
-    <br><br>
-    
-&nbsp;&nbsp;&nbsp;&nbsp;
-This study aims to explore the application of large language models in generating stories from music.
-   The motivation for this research stems from the intrinsic role of music in culture, but accurately expressing the emotional narratives within music through text is considered to be challenging.
-    This study introduces an approach to ensure that stories encapsulate the emotional fluctuations present in the music.
-     With the advancement of large language models, we have witnessed their applications in various creative domains.
-      The objective of this research is to develop a system that takes music as input and produces stories sentimentally embedded within the music, demonstrating a proof of concept by combining multiple models.
-       The study utilizes tools such as PyTorch and investigates shared representations of text and music as a means to achieve emotional alignment between these mediums of communication.
-        The results of the research indicate that the models for music and text emotion recognition perform well, and a complete generation process has been developed. 
-        In short, there are currently models that directly generate music, and there are also models that integrate music into an introduction, but there is no model that generates stories based on the emotions in the music. Our research is to solve this problem by utilizing our models trained for  music and text emotion recognition with  the LLaMA 2 public pre-trained model to generate stories with emotional fluctuations similar to the target music. We also propose to train a GAN  model that can directly transform music into emotionally homogeneous tales by combining STFT-represented music, vectorized text of the corresponding tale, and the vectorized topic of the tale into an image to train the discriminator and then the generator. 
-      <br><a href="https://drive.google.com/drive/folders/1aZyOtbcd0If-viBAoh4s3Vkuz9RoyXzB?usp=sharing"  target="_blank" rel="noreferrer noopener">posters used in this competition</a>
-        <br><br>
-      <b>Social Impact: </b>With this chain of models, we can empower deaf people by enabling them to experience music through reading the generated stories.
-    </dd>
-
-<br>
-<dt><b>2023 Intel® AI Global Impact Festival Country/Region/Territory Recognition for AI Projects</b></dt>
-<dd><div>
-  <div style="float: right;width:40%"><img src="intel1.jpeg" width="200" height="200"> <img src="intel2.jpg" width="360" height="200"></div>
-  <div style="float:none;width: 50%;">&nbsp;&nbsp;&nbsp;&nbsp;Taiwan's annual rice production of 1.4-1.5 million tons relies on clean water resources, but industrial development has increased water pollutants, endangering the environment. Detecting these pollutants is now an urgent global task. Our project proposes bionic structures using beetle wing templates to transfer PDMS (polydimethylsiloxane). Our innovative technology combines SERS analysis and CNN for pollutant R6G molecule detection with an impressive accuracy of 98-99%. Intel OpenVINO optimizes performance, achieving an 8-fold increase in inference speed without sacrificing accuracy. Our testing platform, Intel DevCloud, utilizes the high-performance Intel Xeon Gold 6128 CPU.
-    We aim to extend our technology beyond R6G detection for real-time water quality monitoring in Taiwan's rivers, aligning with SDG 6 (Clean Water and Sanitation) and SDG 9 (Industry, Innovation, and Infrastructure). <br><br>
-    <b>Social Impact: </b>Our mission is to contribute to scientific research, ensuring the sustainability of Taiwan's water resources through cutting-edge, efficient, and accurate water quality analysis.</div>
-
-</div></dd>
-<br>
-<dt><b>2023 “I think, therefore I am!” - SDGs National High School Smart Makers Proposal Competition Creativity Award</b></dt>
-<dd><div>
-  
-  <div style="float: right;width:20%;"><img src="SDGScomp-1.png" style="max-width:80%;height: auto;"></div>
-  
-  <div style="float: none;width:80%;">&nbsp;&nbsp;&nbsp;&nbsp;In this competition, we trained a siamese model to identify potential diseases from x-ray chest scannings. Since the model we trained is a siamese model, we can easily fine-tune/transfer-learn it to identify other emerging new diseases.
-    <br>
-     <a href="https://github.com/TWTom041/XRay-Siamese-Network" target="_blank" rel="noreferrer noopener">repository </a>
-    <br><br>
-    <b>Social Impact: </b>We hope to speed up the diagnosis process and lower the cost for existing and emerging diseases through this model.
-     
+  <section class="hero" style="padding-bottom:28px">
+    <div class="container">
+      <p class="eyebrow">STEM &amp; Research</p>
+      <h1>Research, Publications &amp; Competitions</h1>
+      <p class="lead">Machine learning for physical measurements, multimodal systems, and real-world impact — from published NeurIPS workshop research to international science fairs.</p>
     </div>
+  </section>
 
-</div></dd>
+  <!-- Featured Publication -->
+  <section class="section" style="padding-top:12px">
+    <div class="container">
+      <h2 class="section-title">Featured Publication</h2>
+      <article class="card pub">
+        <p class="meta">NeurIPS 2026 Workshop Paper · First Author</p>
+        <h3 class="pub-title">Alignment Without Binding: A Credit-Depth Threshold for Cross-Modal Transfer in Local Learning</h3>
+        <p><strong>Anthony Yeh</strong>, Colby College</p>
+        <p>Accepted to the BabyVLM: Toward Developmentally Plausible Multimodal Systems workshop (and DevAI workshop) at the 40th Conference on Neural Information Processing Systems (NeurIPS 2026).</p>
+        <div class="media-row">
+          <img src="neurips2026_poster1.jpg" alt="Anthony Yeh presenting the NeurIPS 2026 poster">
+          <img src="neurips2026_atlanta.jpg" alt="Anthony Yeh at the Welcome to Atlanta NeurIPS 2026 sign">
+          <img src="neurips2026_poster2.jpg" alt="Anthony Yeh with the NeurIPS 2026 poster">
+        </div>
+        <p><strong>Abstract:</strong> We train image and caption encoders from scratch with a symmetric InfoNCE coupling and vary a single knob, the per-layer credit depth d: how many blocks a local contrastive gradient reaches before a stop-gradient, from strictly per-layer credit (d=1) to backpropagation through the trunk (d=4). At 156M parameters, transfer is a step function of d. Strictly local credit fits the training coupling to the same 0.99 train latent retrieval criterion as the other local arms, yet it transfers only 1.10× held-out category precision@10 over a base rate of 8.1%. One more layer of reach recovers most of backpropagation's lift, and d=3,4 plateau. Across 156M, 330M and 0.70B parameters, we separate the cost of credit reach from the cost of one loss per block against a single global loss. We also find that caption density is the one data-side intervention that moves the coupling, raising lift from 2.26 to 4.35× across three seeds.</p>
+        <p><strong>Key findings:</strong> One layer of credit reach is the threshold for cross-modal binding; beyond d=2, more reach adds nothing. The residual gap to backpropagation (+0.10 to +0.19 in lift) comes from per-block objectives, not credit truncation. A trunk frozen at random initialization transfers better than one trained under strictly local credit.</p>
+        <p><a href="./alignment_without_binding_neurips2026.pdf" target="_blank" rel="noopener">Read the paper (PDF)</a> · <a href="https://neurips.cc/" target="_blank" rel="noopener">NeurIPS 2026</a></p>
+      </article>
+    </div>
+  </section>
 
-<br>
-<dt><b>2023 Taiwan National High Performance Engineering Application Competition Honorable Mention Award</b></dt>
-<dd>
-  <div>
-  <div><img src="hipac.png" width="400" height="200">&nbsp;&nbsp;<img src="hipaw.jpg" width="280" height="200"></div>
-  <div>&nbsp;&nbsp;&nbsp;&nbsp;In this competition, we took on the challenge of using and optimizing high-performance computing for Computational Fluid Dynamics(CFD), the ForecastNet model, and Nivida's HPC-Benchmarks. This was a really interesting experience because we never got into CFD before, so we basically had to learn everything from scratch. Despite this, we still managed to figure out the solutions to most of the questions, and won this award!</div>
-</div>
-</dd>
-<br>
-<dt><b>2023 The 6th National High School Physics Research and Practice Competition Bronze Award</b></dt>
-<dd><div>
+  <!-- Research Experience -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <h2 class="section-title">Research Experience</h2>
+      <p class="section-sub">Current and recent appointments.</p>
+      <div class="stack">
+        <article class="card">
+          <p class="meta">May 2026 – Present · Mentor: Prof. Tahiya Chowdhury</p>
+          <h3 class="card-title">Research Assistant, HUMANE Lab, Colby College</h3>
+          <ul class="list">
+            <li>Forecast lake water clarity from sparse, irregular, high-missingness time series across 1,136 basins; presented at the CUSRR symposium.</li>
+            <li>Developed a CatBoost-guided MICE imputation pipeline with leakage-aware temporal evaluation; held-out R² of 0.83–1.00 across 18 variables under artificial masking on two test lakes.</li>
+            <li>Compare continuous-time models (Liquid Time-Constant Networks, Neural ODEs/CDEs, Time-Aware LSTM) with tree-based baselines and tabular foundation models; investigate causal discovery and graph neural networks on Colby's SLURM GPU cluster.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <p class="meta">Nov 2025 – Present · Mentor: Prof. Stacy Doore</p>
+          <h3 class="card-title">Research Assistant, INSITE Lab, Colby College</h3>
+          <p>Fine-tune LLaVA with LoRA for accessible art descriptions; exploring few-shot baselines, RLHF, and RLAIF.</p>
+        </article>
+        <article class="card">
+          <p class="meta">Jan – Apr 2026</p>
+          <h3 class="card-title">AI Project Intern, NeuralSeek</h3>
+          <p>Developed and deployed agentic retrieval-augmented generation systems for production clients.</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
-<div><img src="phydeb.jpg" width="300" height="200"></div>
-<div>&nbsp;&nbsp;&nbsp;&nbsp;For this competition, there were three stages. In the first stage, we had to take a test on physics to prove we were at the top percentage.
-  For the next stage, we were given a random experiment (pancake rotation in our case) and we had to dicuss the factors that affected it and write a report on our experiment.
-  Finally, the last stage was physics debate, where we presented our experiments to other teams and we debated about the posible flaws and whose experiment discussed more factors etc.<br>
-  <a href="https://docs.google.com/presentation/d/1Np-bQthAsa_q-9T--_Nu3bRhF9UPq61p9Qzu5Su36vQ/edit?usp=sharing" target="_blank" rel="noreferrer noopener">PPT we used for presentation during final stage</a>
-</div>
+  <!-- Research Projects -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <h2 class="section-title">Research Projects</h2>
+      <p class="section-sub">Selected projects in imaging, spectroscopy, and ML for healthcare.</p>
 
-</div></dd>
-<br>
-<dt><b>2023 National High School Medical Technology Creativity Competition (Smart Medical Treatment) Honorable Mention Award</b></dt>
-<dd><img src="med.png" width="300" height="200"><br>
+      <article class="card">
+        <p class="meta">Jun – Aug 2023</p>
+        <h3 class="card-title">Raman/SERS Detection of Pollutant Molecules</h3>
+        <div class="media-row">
+          <img src="intel1.jpeg" alt="Intel AI Global Impact Festival project photo">
+          <img src="intel2.jpg" alt="Intel AI Global Impact Festival project photo">
+        </div>
+        <p>Collaborated with an older student studying beetle-wing-templated PDMS substrates for surface-enhanced Raman spectroscopy; trained a CNN to classify Rhodamine 6G spectra at 99% accuracy. Used OpenVINO for 8× faster edge inference; received the Country/Region/Territory Recognition Award for AI Projects, Intel AI Global Impact Festival.</p>
+        <p><strong>Social Impact:</strong> Our mission is to contribute to scientific research, ensuring the sustainability of water resources through cutting-edge, efficient, and accurate water quality analysis.</p>
+      </article>
 
-In this competition, we trained a CNN model to identify potential diseases from x-ray chest scannings. <br>
-<a href="./22A0225_胸腔X光辨識 (1).pdf" download="cnn-X-ray-chest-scanning">presentation of our project used in competition</a>
-<br><br>
-<b>Social Impact: </b>We hope to speed up the diagnosis process for the trained diseases.
+      <article class="card">
+        <p class="meta">Mar – Oct 2023</p>
+        <h3 class="card-title">Chest X-ray Disease Detection</h3>
+        <div class="media-row">
+          <img src="med.png" alt="Chest X-ray disease detection project">
+        </div>
+        <p>Trained CNN and Siamese networks on CXR8, using few-shot learning for diseases with limited labels; Honorable Mention, Taiwan National High School Medical Technology Creativity Competition.</p>
+        <p><strong>Social Impact:</strong> We hope to speed up the diagnosis process for the trained diseases.</p>
+      </article>
+    </div>
+  </section>
 
+  <!-- Competitions & Awards -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <h2 class="section-title">Competitions &amp; Awards</h2>
+      <p class="section-sub">Selected honors from international and national competitions.</p>
 
-</dd>
-<br>
-<dt><b>2023 “Looking Up Cup” National Science HomeRun Implementation Competition Excellence Award</b></dt>
-<dd>
-  <img src="hr.jpg" width="275" height="200"><br>
-  In this competition, we created a model that can capture and identify the vibration modes (caused by handwriting alphabet letters on table).
-  <br><a href="./麥克森的魔法.pdf" download="michelson_interferometer_vibration_mode_identification">report</a>
-  <br><br>
-<b>Social Impact: </b>This model can be used for quickly identifying vibrations that could come from an earthquake and alert civillians.
-  
-</dd>
-<br>
-<dt><b>2022 National “Creative Application of Emerging Technology and Information Technology” Competition held by Taiwan Department of Education First Place</b></dt>
-<dd>
-<img src="masterpainter.jfif" width="400" height="300"><br>
-We improved the previous (2022 National High School Emerging Technology - Smart Internet of Things Creative Application Competition) center-of-gravity distance sorting: use YOLO as the object in the image, and then use the GrabCut algorithm to distinguish the background and subject in the frame drawn by YOLO. Draw the subject first and then the background. This method allows the program to draw first Focus and draw objects one by one, more like how people draw.
-<br>
-<a href="./草稿大師論文.pdf" dowload="sketch_master">paper</a>
-<br><br>
-<b>Social Impact: </b>With this project, we plan to help both elders with dementia and children who are learning art.
+      <article class="card">
+        <p class="meta">2024</p>
+        <h3 class="card-title">Intel® AI Global Impact Festival Country/Region/Territory Recognition for AI Projects</h3>
+        <div class="media-row">
+          <img src="intel2024.jpg" alt="Intel AI Global Impact Festival 2024">
+          <img src="Intelphoto2024.jpg" alt="Intel AI Global Impact Festival 2024">
+        </div>
+        <p>For this year's Intel® AI Global Impact Festival, we designed a platform that enables users to have easy access to resources that allow them to acquire the needed skills for their most suitable jobs. Here is how it would be used: First, the user will take an aptitude test and find out the most suitable jobs for the user. The chatbot assistant on our platform will provide you with consultation service about jobs, such as the average salary, workplace environment, job market, etc. It will recommend the most suitable "courses" once you decide the job. The "courses" could be traditional videos or other LLMs using LoRAs and RAGs that can not only teach knowledge and skills, but also provide 24/7 consultation service on the topic. By developing this platform, we aim to provide people with quality education, reduce poverty, and provide people with decent work and the economy with economic growth.</p>
+        <p><a href="https://docs.google.com/presentation/d/1qxUFOy2mx6wfEEPEQYx3jUWbE0IFTWHphc4BL4oUXQ8/edit?usp=sharing" target="_blank" rel="noopener">Presentation PPT used</a></p>
+        <p><strong>Social Impact:</strong> Our mission is to reduce inequality and empower individuals by offering accessible resources for skill development and career advancement. Through this innovation, we aim to create more opportunities for personal and professional growth, and foster a more inclusive and equitable society.</p>
+      </article>
 
-</dd>
-<br>
-<dt><b>2022 National High School Emerging Technology - Smart Internet of Things Creative Application Competition Honorable Mention Award</b></dt>
-<dd>In this competition, we used blurring methods to find out the main target in the picture/photo the user wants to draw. Then we used a ML clustering method (similar to Single-Linkage Clustering) to identify all the lines/strokes. According to the position of these strokes, we can present them in different orders:
-  start from center of gravity than work outwards, start from the borders than work inwards, top to bottom, bottom to top, etc.
-  <br><br>
-<b>Social Impact: </b>With this project, we plan to help both elders with dementia and children who are learning art.
-</dd>
-<br>
-<dt><b>2020 Taipei Municipal Junior High School Future Talent Prize Winner, awarded by the Principal of Taipei Municipal Junior High School</b>
-</dt>
-</dl>
-<hr>
-<t1><b>Research Experience:</b></t1>
-<dl>
-  <dt><b>Research Assistant, HUMANE Lab, Colby College (May 2026 - Present)</b></dt>
-  <dd>
-    Forecast lake water clarity from sparse, irregular, high-missingness time series across 1,136 basins (mentor: Prof. Tahiya Chowdhury); presented at the CUSRR symposium.
-    Developed a CatBoost-guided MICE imputation pipeline with leakage-aware temporal evaluation; held-out R² of 0.83-1.00 across 18 variables under artificial masking on two test lakes.
-    Compare continuous-time models (Liquid Time-Constant Networks, Neural ODEs/CDEs, Time-Aware LSTM) with tree-based baselines and tabular foundation models; investigate causal discovery and graph neural networks on Colby's SLURM GPU cluster.
-  </dd>
-<br>
-  <dt><b>Research Assistant, INSITE Lab, Colby College (Nov 2025 - Present)</b></dt>
-  <dd>
-    Fine-tune LLaVA with LoRA for accessible art descriptions; exploring few-shot baselines, RLHF, and RLAIF (mentor: Prof. Stacy Doore).
-  </dd>
-<br>
-  <dt><b>AI Project Intern, NeuralSeek (Jan - Apr 2026)</b></dt>
-  <dd>
-    Developed and deployed agentic retrieval-augmented generation systems for production clients.
-  </dd>
-<br>
-</dl>
-<hr>
-<t1><b>Certifications & Education:</b></t1>
-<dl>
-  <dt><b>Colby College (Expected May 2029)</b></dt>
-  <dd>
-    B.A. in Mathematics and Computer Science, concentration in Artificial Intelligence
-    <br>GPA: 4.13/4.00; Presidential Scholar; Dean's List
-    <br>Coursework: Neural Networks, Bio-Inspired Machine Learning (audited), Data Structures and Algorithms, Data Analysis and Visualization, Linear Algebra, Single- and Multivariable Calculus, Modern Physics I
-  </dd>
-  <br>
-  <dt><b>Advanced Placement Computer Science (not to be confused with AP CSA)</b></dt>
-  <dd>
-    <p1>Programming concept questions: 4/5</p1>
-    <br>
-    <p1>Programming implementation questions: 4/5</p1>
-  </dd>
-  <br>
-  <dt><b>Data Structure & Advanced C++ Programming Course Certificate, College of Electrical Engineering & Computer Science, National Taiwan University (2019)</b></dt>
-  <br><dt><b>C/C++ Programming Course Certificate, College of Electrical Engineering & Computer Science, National Taiwan University (2018)</b></dt>
-  <br><dt><b>Arduino Coding and Makers Fair Certificate, CodingAPE Academy (2017)</b></dt>
-  <br><dt><b>HASSE NASA Junior Space School Certificate, Houston Texas (2017) (see Others)</b></dt>
-  <dd><img src="spcert.jpg" height="300" width="400"></dd>
-</dl>
-<hr>
-<t1><b>Other related extracurricular activities & Leadership:</b></t1>
-<dl>
-  <dt><b>Leadership & Teaching:</b></dt>
-  <dd>
-    Founder and President, Colby High-Performance Computing Club (Jan 2026 - Present) - Lead a club of about 40 members with weekly training in HPC, parallel computing, and machine learning.
-    <br>Teaching Assistant, Colby College 2026 - Present - Calculus (MA125), Data Structures and Algorithms (CS231), Data Analysis and Visualization (CS251).
-    <br>Taiwan National High-Performance Application Competition 2023 - 2025 - Honorable Mention three years running; CUDA-Q, particle simulation, and CFD.
-  </dd>
-  <br>
-  <dt><b>Mechanical and electrical integration winter vacation training preliminary class</b></dt>
-  <dd>held by Affiliated Senior High School of National Taiwan Normal University Robotics Club & New Taipei Municipal ChingShui High School Emerging Technology Club</dd>
-  <br>
-  <dt><b>HSNU Robotics Club</b></dt>
-  <dd>Assisted other peers in understanding what was being taught</dd>
-  <br><dt><b>HSNU Computer Club</b></dt>
-  <dd>Gave lectures on programming language "Haskell" <a href="https://docs.google.com/presentation/d/1dkWt1prDXymujKRYb3LlU1KHnR6sbP0H3DjayFlvckI/edit?usp=sharing">ppt used</a></dd>
-  <br><dt><b>Other programming projects:</b></dt>
-  <dd><a href="https://github.com/ComicPredictor/ComicOCR" target="_blank" rel="noreferrer noopener"><b>Better version of largecats/comics-ocr that uses LLMs to correct the text using Python</b></a>
-    <br><a href="https://github.com/AnthonyYeh/bouncelang" target="_blank" rel="noreferrer noopener"><b>Interpreter for programming language based on collisions using raylib.zig</b></a>
-    <br><a href="https://github.com/AnthonyYeh/PestAnnihilatorEsp32CamCode" target="_blank" rel="noreferrer noopener"><b>Robot that identifies pests using C and Python</b></a>
-    <br><a href="https://github.com/AnthonyYeh/Legendre-s-polynomials" target="_blank" rel="noreferrer noopener"><b>Visualizing Legendre's polynomials using gnuplot.h (C++)</b></a>
-    <br><a href="https://github.com/AnthonyYeh/vector" target="_blank" rel="noreferrer noopener"><b>Visualizing vectors, dot and cross operations using gnuplot.h (C++)</b></a>
-  </dd>
-  <br>
-  <dt><b>Technical Skills:</b></dt>
-  <dd>
-    <b>Programming:</b> Python, C/C++, Java, Verilog, CUDA, MATLAB, R, Rust, Zig, JavaScript, Haskell, OCaml<br>
-    <b>Machine learning:</b> PyTorch, TensorFlow, Hugging Face, scikit-learn, LoRA, RLHF, RAG, OpenVINO<br>
-    <b>Hardware and scientific computing:</b> CAD (Onshape), Arduino, ESP32, Raspberry Pi, SLURM, MPI, CUDA-Q, Qiskit, LAMMPS, SU2, PIConGPU, Linux, Git, Docker
-  </dd>
-</dl>
-<hr>
+      <article class="card">
+        <p class="meta">2024</p>
+        <h3 class="card-title">Taiwan National High Performance Engineering Application Competition — Honorable Mention Award</h3>
+        <div class="media-row">
+          <img src="newhipac.jpg" alt="Taiwan National High Performance Engineering Application Competition 2024">
+        </div>
+        <p>In this competition, we took on the challenge of using and optimizing high-performance computing for Plasma and Particle Simulation, NVIDIA's HPC-Benchmarks, and reverse hashing with hashcat. We learned even more about distributed and high-performance computing in this experience.</p>
+        <p><a href="https://docs.google.com/presentation/d/1M_yjeafQFqPrrjoBjgb5PMyViBXShwnqq5ve_3GVLLU/edit?usp=sharing" target="_blank" rel="noopener">Presentation PPT used</a></p>
+      </article>
+
+      <article class="card">
+        <p class="meta">2024</p>
+        <h3 class="card-title">Taipei City's 57th Primary and Secondary School Science Exhibition — Excellence Award</h3>
+        <div class="media-row">
+          <img src="tpsci.jpg" alt="Taipei City Science Exhibition 2024">
+        </div>
+        <p>We converted the "Music to Emotionally Similar Story" produced by the International Science Exhibition into emotionally similar music and stories, and we achieved the story to emotionally similar music by fine-tuning the T5 model to convert the story into emotionally similar music's description, and then converting that to music through Meta's MusicGen model.</p>
+        <p><a href="./tpsf.pdf" target="_blank" rel="noopener">Certificate and poster used</a></p>
+        <p><strong>Social Impact:</strong> By letting people suffering from ADHD and autism read stories with colorful pictures while listening to the music generated from these stories, it can act as a form of therapy for them.</p>
+      </article>
+
+      <article class="card">
+        <p class="meta">2024</p>
+        <h3 class="card-title">Taiwan International Science Fair — Fourth Prize (Computer Science and Information Engineering)</h3>
+        <p class="section-sub">Includes students from all over the world, including USA, France, Japan, Korea, India, Turkey, Brazil, etc.</p>
+        <div class="media-row wide">
+          <img src="tisf1.jpg" alt="Taiwan International Science Fair 2024">
+          <img src="tisf2.jpg" alt="Taiwan International Science Fair 2024">
+        </div>
+        <p>This study aims to explore the application of large language models in generating stories from music. The motivation for this research stems from the intrinsic role of music in culture, but accurately expressing the emotional narratives within music through text is considered to be challenging. This study introduces an approach to ensure that stories encapsulate the emotional fluctuations present in the music. With the advancement of large language models, we have witnessed their applications in various creative domains. The objective of this research is to develop a system that takes music as input and produces stories sentimentally embedded within the music, demonstrating a proof of concept by combining multiple models. The study utilizes tools such as PyTorch and investigates shared representations of text and music as a means to achieve emotional alignment between these mediums of communication. The results of the research indicate that the models for music and text emotion recognition perform well, and a complete generation process has been developed. In short, there are currently models that directly generate music, and there are also models that integrate music into an introduction, but there is no model that generates stories based on the emotions in the music. Our research is to solve this problem by utilizing our models trained for music and text emotion recognition with the LLaMA 2 public pre-trained model to generate stories with emotional fluctuations similar to the target music. We also propose to train a GAN model that can directly transform music into emotionally homogeneous tales by combining STFT-represented music, vectorized text of the corresponding tale, and the vectorized topic of the tale into an image to train the discriminator and then the generator.</p>
+        <p><a href="https://drive.google.com/drive/folders/1aZyOtbcd0If-viBAoh4s3Vkuz9RoyXzB?usp=sharing" target="_blank" rel="noopener">Posters used in this competition</a></p>
+        <p><strong>Social Impact:</strong> With this chain of models, we can empower deaf people by enabling them to experience music through reading the generated stories.</p>
+      </article>
+
+      <article class="card">
+        <p class="meta">2023</p>
+        <h3 class="card-title">Intel® AI Global Impact Festival Country/Region/Territory Recognition for AI Projects</h3>
+        <div class="media-row">
+          <img src="intel1.jpeg" alt="Intel AI Global Impact Festival 2023">
+          <img src="intel2.jpg" alt="Intel AI Global Impact Festival 2023">
+        </div>
+        <p>Taiwan's annual rice production of 1.4–1.5 million tons relies on clean water resources, but industrial development has increased water pollutants, endangering the environment. Detecting these pollutants is now an urgent global task. Our project proposes bionic structures using beetle wing templates to transfer PDMS (polydimethylsiloxane). Our innovative technology combines SERS analysis and CNN for pollutant R6G molecule detection with an impressive accuracy of 98–99%. Intel OpenVINO optimizes performance, achieving an 8-fold increase in inference speed without sacrificing accuracy. Our testing platform, Intel DevCloud, utilizes the high-performance Intel Xeon Gold 6128 CPU. We aim to extend our technology beyond R6G detection for real-time water quality monitoring in Taiwan's rivers, aligning with SDG 6 (Clean Water and Sanitation) and SDG 9 (Industry, Innovation, and Infrastructure).</p>
+        <p><strong>Social Impact:</strong> Our mission is to contribute to scientific research, ensuring the sustainability of Taiwan's water resources through cutting-edge, efficient, and accurate water quality analysis.</p>
+      </article>
+
+      <article class="card">
+        <p class="meta">2023</p>
+        <h3 class="card-title">"I think, therefore I am!" — SDGs National High School Smart Makers Proposal Competition — Creativity Award</h3>
+        <div class="media-row">
+          <img src="SDGScomp-1.png" alt="SDGs Smart Makers Proposal Competition">
+        </div>
+        <p>In this competition, we trained a Siamese model to identify potential diseases from x-ray chest scannings. Since the model we trained is a Siamese model, we can easily fine-tune/transfer-learn it to identify other emerging new diseases.</p>
+        <p><a href="https://github.com/TWTom041/XRay-Siamese-Network" target="_blank" rel="noopener">Repository</a></p>
+        <p><strong>Social Impact:</strong> We hope to speed up the diagnosis process and lower the cost for existing and emerging diseases through this model.</p>
+      </article>
+
+      <article class="card">
+        <p class="meta">2023</p>
+        <h3 class="card-title">Taiwan National High Performance Engineering Application Competition — Honorable Mention Award</h3>
+        <div class="media-row">
+          <img src="hipac.png" alt="Taiwan National High Performance Engineering Application Competition 2023">
+          <img src="hipaw.jpg" alt="Taiwan National High Performance Engineering Application Competition 2023">
+        </div>
+        <p>In this competition, we took on the challenge of using and optimizing high-performance computing for Computational Fluid Dynamics (CFD), the ForecastNet model, and NVIDIA's HPC-Benchmarks. This was a really interesting experience because we never got into CFD before, so we basically had to learn everything from scratch. Despite this, we still managed to figure out the solutions to most of the questions, and won this award!</p>
+      </article>
+
+      <article class="card">
+        <p class="meta">2023</p>
+        <h3 class="card-title">The 6th National High School Physics Research and Practice Competition — Bronze Award</h3>
+        <div class="media-row">
+          <img src="phydeb.jpg" alt="National High School Physics Research and Practice Competition">
+        </div>
+        <p>For this competition, there were three stages. In the first stage, we had to take a test on physics to prove we were at the top percentage. For the next stage, we were given a random experiment (pancake rotation in our case) and we had to discuss the factors that affected it and write a report on our experiment. Finally, the last stage was physics debate, where we presented our experiments to other teams and we debated about the possible flaws and whose experiment discussed more factors etc.</p>
+        <p><a href="https://docs.google.com/presentation/d/1Np-bQthAsa_q-9T--_Nu3bRhF9UPq61p9Qzu5Su36vQ/edit?usp=sharing" target="_blank" rel="noopener">PPT we used for presentation during final stage</a></p>
+      </article>
+
+      <article class="card">
+        <p class="meta">2023</p>
+        <h3 class="card-title">National High School Medical Technology Creativity Competition (Smart Medical Treatment) — Honorable Mention Award</h3>
+        <div class="media-row">
+          <img src="med.png" alt="National High School Medical Technology Creativity Competition">
+        </div>
+        <p>In this competition, we trained a CNN model to identify potential diseases from x-ray chest scannings.</p>
+        <p><a href="./22A0225_胸腔X光辨識 (1).pdf" download="cnn-X-ray-chest-scanning">Presentation of our project used in competition</a></p>
+        <p><strong>Social Impact:</strong> We hope to speed up the diagnosis process for the trained diseases.</p>
+      </article>
+
+      <article class="card">
+        <p class="meta">2023</p>
+        <h3 class="card-title">"Looking Up Cup" National Science HomeRun Implementation Competition — Excellence Award</h3>
+        <div class="media-row">
+          <img src="hr.jpg" alt="Looking Up Cup National Science HomeRun Implementation Competition">
+        </div>
+        <p>In this competition, we created a model that can capture and identify the vibration modes (caused by handwriting alphabet letters on table).</p>
+        <p><a href="./麥克森的魔法.pdf" download="michelson_interferometer_vibration_mode_identification">Report</a></p>
+        <p><strong>Social Impact:</strong> This model can be used for quickly identifying vibrations that could come from an earthquake and alert civilians.</p>
+      </article>
+
+      <article class="card">
+        <p class="meta">2022</p>
+        <h3 class="card-title">National "Creative Application of Emerging Technology and Information Technology" Competition (Taiwan Department of Education) — First Place</h3>
+        <div class="media-row">
+          <img src="masterpainter.jfif" alt="Creative Application of Emerging Technology competition project">
+        </div>
+        <p>We improved the previous (2022 National High School Emerging Technology - Smart Internet of Things Creative Application Competition) center-of-gravity distance sorting: use YOLO as the object in the image, and then use the GrabCut algorithm to distinguish the background and subject in the frame drawn by YOLO. Draw the subject first and then the background. This method allows the program to draw first Focus and draw objects one by one, more like how people draw.</p>
+        <p><a href="./草稿大師論文.pdf" download="sketch_master">Paper</a></p>
+        <p><strong>Social Impact:</strong> With this project, we plan to help both elders with dementia and children who are learning art.</p>
+      </article>
+
+      <article class="card">
+        <p class="meta">2022</p>
+        <h3 class="card-title">National High School Emerging Technology — Smart Internet of Things Creative Application Competition — Honorable Mention Award</h3>
+        <p>In this competition, we used blurring methods to find out the main target in the picture/photo the user wants to draw. Then we used a ML clustering method (similar to Single-Linkage Clustering) to identify all the lines/strokes. According to the position of these strokes, we can present them in different orders: start from center of gravity then work outwards, start from the borders then work inwards, top to bottom, bottom to top, etc.</p>
+        <p><strong>Social Impact:</strong> With this project, we plan to help both elders with dementia and children who are learning art.</p>
+      </article>
+
+      <article class="card">
+        <p class="meta">2020</p>
+        <h3 class="card-title">Taipei Municipal Junior High School Future Talent Prize Winner</h3>
+        <p>Awarded by the Principal of Taipei Municipal Junior High School.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Education & Certifications -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <h2 class="section-title">Education &amp; Certifications</h2>
+      <div class="stack">
+        <article class="card pub">
+          <p class="meta">Expected May 2029</p>
+          <h3 class="card-title">Colby College</h3>
+          <p>B.A. in Mathematics and Computer Science, concentration in Artificial Intelligence</p>
+          <p><strong>GPA:</strong> 4.13/4.00 · Presidential Scholar · Dean's List</p>
+          <p><strong>Coursework:</strong> Neural Networks, Bio-Inspired Machine Learning (audited), Data Structures and Algorithms, Data Analysis and Visualization, Linear Algebra, Single- and Multivariable Calculus, Modern Physics I</p>
+        </article>
+        <article class="card">
+          <h3 class="card-title">Advanced Placement Computer Science (not to be confused with AP CSA)</h3>
+          <ul class="list">
+            <li>Programming concept questions: 4/5</li>
+            <li>Programming implementation questions: 4/5</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3 class="card-title">Course Certificates &amp; Programs</h3>
+          <ul class="list">
+            <li>Data Structure &amp; Advanced C++ Programming Course Certificate, College of Electrical Engineering &amp; Computer Science, National Taiwan University (2019)</li>
+            <li>C/C++ Programming Course Certificate, College of Electrical Engineering &amp; Computer Science, National Taiwan University (2018)</li>
+            <li>Arduino Coding and Makers Fair Certificate, CodingAPE Academy (2017)</li>
+            <li>HASSE NASA Junior Space School Certificate, Houston, Texas (2017) (see Others)</li>
+          </ul>
+          <div class="media-row">
+            <img src="spcert.jpg" alt="HASSE NASA Junior Space School certificate">
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership & Activities -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <h2 class="section-title">Leadership, Activities &amp; Programming Projects</h2>
+      <div class="stack">
+        <article class="card">
+          <h3 class="card-title">Leadership &amp; Teaching</h3>
+          <ul class="list">
+            <li>Founder and President, Colby High-Performance Computing Club (Jan 2026 – Present) — Lead a club of about 40 members with weekly training in HPC, parallel computing, and machine learning.</li>
+            <li>Teaching Assistant, Colby College (2026 – Present) — Calculus (MA125), Data Structures and Algorithms (CS231), Data Analysis and Visualization (CS251).</li>
+            <li>Taiwan National High-Performance Application Competition (2023 – 2025) — Honorable Mention three years running; CUDA-Q, particle simulation, and CFD.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3 class="card-title">Clubs &amp; Training</h3>
+          <ul class="list">
+            <li><strong>Mechanical and electrical integration winter vacation training preliminary class</strong> — held by Affiliated Senior High School of National Taiwan Normal University Robotics Club &amp; New Taipei Municipal ChingShui High School Emerging Technology Club</li>
+            <li><strong>HSNU Robotics Club</strong> — Assisted other peers in understanding what was being taught</li>
+            <li><strong>HSNU Computer Club</strong> — Gave lectures on programming language "Haskell" (<a href="https://docs.google.com/presentation/d/1dkWt1prDXymujKRYb3LlU1KHnR6sbP0H3DjayFlvckI/edit?usp=sharing" target="_blank" rel="noopener">PPT used</a>)</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3 class="card-title">Other Programming Projects</h3>
+          <ul class="list">
+            <li><a href="https://github.com/ComicPredictor/ComicOCR" target="_blank" rel="noopener">Better version of largecats/comics-ocr that uses LLMs to correct the text using Python</a></li>
+            <li><a href="https://github.com/AnthonyYeh/bouncelang" target="_blank" rel="noopener">Interpreter for programming language based on collisions using raylib.zig</a></li>
+            <li><a href="https://github.com/AnthonyYeh/PestAnnihilatorEsp32CamCode" target="_blank" rel="noopener">Robot that identifies pests using C and Python</a></li>
+            <li><a href="https://github.com/AnthonyYeh/Legendre-s-polynomials" target="_blank" rel="noopener">Visualizing Legendre's polynomials using gnuplot.h (C++)</a></li>
+            <li><a href="https://github.com/AnthonyYeh/vector" target="_blank" rel="noopener">Visualizing vectors, dot and cross operations using gnuplot.h (C++)</a></li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3 class="card-title">Technical Skills</h3>
+          <p><strong>Programming:</strong> Python, C/C++, Java, Verilog, CUDA, MATLAB, R, Rust, Zig, JavaScript, Haskell, OCaml</p>
+          <p><strong>Machine learning:</strong> PyTorch, TensorFlow, Hugging Face, scikit-learn, LoRA, RLHF, RAG, OpenVINO</p>
+          <p><strong>Hardware and scientific computing:</strong> CAD (Onshape), Arduino, ESP32, Raspberry Pi, SLURM, MPI, CUDA-Q, Qiskit, LAMMPS, SU2, PIConGPU, Linux, Git, Docker</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© 2026 Anthony Yeh</p>
+    <p><a href="mailto:aayeh29@colby.edu">aayeh29@colby.edu</a> · <a href="https://github.com/aayeh29-arch" target="_blank" rel="noopener">GitHub</a></p>
+  </div>
+</footer>
+
 </body>
 </html>

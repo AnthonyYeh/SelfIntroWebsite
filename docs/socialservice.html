@@ -1,85 +1,121 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>I'm Anthony!</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anthony Yeh — Social service, leadership, and teaching.">
+  <title>Anthony Yeh | Social Service</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body style="margin:20px">
-  <style>
-    body {
-        margin: 0;
-        font-family: Arial, sans-serif;
-    }
-    .navbar {
-        display: flex;
-        background-color: #333;
-        overflow: hidden;
-    }
-    .navbar a {
-        flex: 1;
-        text-align: center;
-        padding: 10px 0px;
-        text-decoration: none;
-        color: white;
-        font-size: 17px;
-        transition: background-color 0.3s;
-    }
-    .navbar a:hover {
-      background-color: #756f6f;
-        color: black;
-    }
-</style>
-<div class="navbar">
-  <a href="index.html">About Me</a>
-  <a href="STEM.html">STEM</a>
-  <a href="art.html">Art</a>
-  <a href="debate&speech.html">Debate & Speech</a>
-  <a href="global.html">Global Exchange</a>
-  <a href="socialservice.html">Social Service</a>
-  <a href="internship.html">Internship</a>
-  <a href="others.html">Others</a>
-</div>
-<br>
-<ol>
-  <li>Social Service as Teacher’s Assistant in AI courses held by Hsinchu County Government for the certified 30 teachers at middle schools and high schools,
-     Topics include introduction to AI, machine’s digital capability, machine learning, and automation.
-     <br><img src="helpin.jpg" width="440" height="330"> <img src="helpin2.jpg" width="275" height="330"></li>
-  <li>Social service at HSNU parent teacher conference: Scheduling coordination, operational tasks, and ushering of the conference
-    
-  </li>
-  <li>HSNU Parents association social service: Coordinating the community public hygiene program (including maintenance of the public areas, such as hallways and bathrooms, etc.)
-    <br><img src="sani.jpg" width="265" height="321"> <img src="nss.jpg" width="450" height="321">
-  </li>
-</ol>
-<br>
-<hr>
-<h2>Leadership, Teaching & Service</h2>
-<dl>
-  <dt><b>Founder and President, Colby High-Performance Computing Club (Jan 2026 - Present)</b></dt>
-  <dd>
-    Lead a club of about 40 members with weekly training in HPC, parallel computing, and machine learning.
-  </dd>
-  <br>
-  <dt><b>Teaching Assistant, Colby College (2026 - Present)</b></dt>
-  <dd>
-    Teaching Assistant for:
-    <ul>
-      <li>Calculus (MA125)</li>
-      <li>Data Structures and Algorithms (CS231)</li>
-      <li>Data Analysis and Visualization (CS251)</li>
-    </ul>
-  </dd>
-  <br>
-  <dt><b>Taiwan National High-Performance Application Competition (2023 - 2025)</b></dt>
-  <dd>
-    Honorable Mention three years running; CUDA-Q, particle simulation, and CFD.
-  </dd>
-  <br>
-  <dt><b>Social Impact & Service Philosophy</b></dt>
-  <dd>
-    &nbsp;&nbsp;&nbsp;&nbsp;I believe in using my technical skills to serve others. From teaching AI to teachers to helping with community events and founding a computing club at Colby, I enjoy finding ways to contribute to my community. Science and engineering can solve global challenges, and I'm driven to pursue projects that help people lead healthier, more sustainable lives.
-  </dd>
-</dl>
-<br>
-<p1>&nbsp;&nbsp;&nbsp;&nbsp;<b>Contact & Links:</b> Email: aayeh29@colby.edu | GitHub: <a href="https://github.com/aayeh29-arch">aayeh29-arch</a> | Portfolio: <a href="https://anthonyyeh.github.io/SelfIntroWebsite/">anthonyyeh.github.io/SelfIntroWebsite</a></p1>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">Anthony Yeh</a>
+    <nav class="nav">
+      <a href="index.html">About</a>
+      <a href="STEM.html">STEM</a>
+      <a href="art.html">Art</a>
+      <a href="debate&amp;speech.html">Debate &amp; Speech</a>
+      <a href="global.html">Global Exchange</a>
+      <a href="socialservice.html" class="active">Social Service</a>
+      <a href="internship.html">Internship</a>
+      <a href="others.html">Others</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" style="padding-bottom:28px">
+    <div class="container">
+      <p class="eyebrow">Social Service, Leadership &amp; Teaching</p>
+      <h1>Service &amp; Leadership</h1>
+      <p class="lead">Using technical skills to serve others — from teaching AI to teachers to leading a high-performance computing club at Colby.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:12px">
+    <div class="container">
+      <h2 class="section-title">Community Service</h2>
+      <div class="stack">
+        <article class="card">
+          <p class="meta">Teacher's Assistant · AI Courses</p>
+          <h3 class="card-title">AI Courses held by Hsinchu County Government</h3>
+          <p>Social Service as Teacher's Assistant in AI courses held by Hsinchu County Government for the certified 30 teachers at middle schools and high schools. Topics include introduction to AI, machine's digital capability, machine learning, and automation.</p>
+          <div class="media-row">
+            <img src="helpin.jpg" alt="Teaching AI courses">
+            <img src="helpin2.jpg" alt="Teaching AI courses">
+          </div>
+        </article>
+        <article class="card">
+          <p class="meta">School Service</p>
+          <h3 class="card-title">HSNU Parent–Teacher Conference</h3>
+          <p>Social service at HSNU parent teacher conference: scheduling coordination, operational tasks, and ushering of the conference.</p>
+        </article>
+        <article class="card">
+          <p class="meta">Community Service</p>
+          <h3 class="card-title">HSNU Parents Association</h3>
+          <p>Coordinating the community public hygiene program (including maintenance of the public areas, such as hallways and bathrooms, etc.)</p>
+          <div class="media-row">
+            <img src="sani.jpg" alt="Community public hygiene program">
+            <img src="nss.jpg" alt="Community public hygiene program">
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <h2 class="section-title">Leadership &amp; Teaching</h2>
+      <div class="stack">
+        <article class="card pub">
+          <p class="meta">Jan 2026 – Present</p>
+          <h3 class="card-title">Founder and President, Colby High-Performance Computing Club</h3>
+          <p>Lead a club of about 40 members with weekly training in HPC, parallel computing, and machine learning.</p>
+        </article>
+        <article class="card">
+          <p class="meta">2026 – Present</p>
+          <h3 class="card-title">Teaching Assistant, Colby College</h3>
+          <p>Teaching Assistant for:</p>
+          <ul class="list">
+            <li>Calculus (MA125)</li>
+            <li>Data Structures and Algorithms (CS231)</li>
+            <li>Data Analysis and Visualization (CS251)</li>
+          </ul>
+        </article>
+        <article class="card">
+          <p class="meta">2023 – 2025</p>
+          <h3 class="card-title">Taiwan National High-Performance Application Competition</h3>
+          <p>Honorable Mention three years running; CUDA-Q, particle simulation, and CFD.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="callout">
+        <h3 class="card-title">Social Impact &amp; Service Philosophy</h3>
+        <p style="margin:0">I believe in using my technical skills to serve others. From teaching AI to teachers to helping with community events and founding a computing club at Colby, I enjoy finding ways to contribute to my community. Science and engineering can solve global challenges, and I'm driven to pursue projects that help people lead healthier, more sustainable lives.</p>
+      </div>
+      <p style="margin-top:20px">
+        <strong>Contact &amp; Links:</strong> <a href="mailto:aayeh29@colby.edu">aayeh29@colby.edu</a> ·
+        <a href="https://github.com/aayeh29-arch" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://anthonyyeh.github.io/SelfIntroWebsite/">anthonyyeh.github.io/SelfIntroWebsite</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© 2026 Anthony Yeh</p>
+    <p><a href="mailto:aayeh29@colby.edu">aayeh29@colby.edu</a> · <a href="https://github.com/aayeh29-arch" target="_blank" rel="noopener">GitHub</a></p>
+  </div>
+</footer>
+
 </body>
 </html>
