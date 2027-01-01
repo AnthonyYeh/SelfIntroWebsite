@@ -41,14 +41,18 @@
 <br>
 <t1><b>Research Projects & Competitions:</b></t1>
 <dl>
-  <dt><b>2026 NeurIPS Workshop: Alignment Without Binding (First Author)</b></dt>
+  <dt><b>2026 NeurIPS Workshop Paper: Alignment Without Binding (First Author)</b></dt>
   <dd>
     <div>
     <div><img src="intel2024.jpg" width="300" height="200"><br>
      </div>
-    <div>&nbsp;&nbsp;&nbsp;&nbsp;First author on "Alignment Without Binding: A Credit-Depth Threshold for Cross-Modal Transfer in Local Learning" accepted to BabyVLM and DevAI workshops at NeurIPS 2026.
-      Showed that strictly block-local credit fits image-caption training pairs but barely transfers to held-out pairs; one more block of gradient reach recovers 86-92% of the category-level lift of matched-recipe backpropagation (156M to 0.70B parameters).
-      <br><a href="https://neurips.cc/">NeurIPS 2026</a><br></div>
+    <div>&nbsp;&nbsp;&nbsp;&nbsp;<b>Anthony Yeh, Colby College</b> — "Alignment Without Binding: A Credit-Depth Threshold for Cross-Modal Transfer in Local Learning."
+      Accepted to the BabyVLM: Toward Developmentally Plausible Multimodal Systems workshop (and DevAI workshop) at the 40th Conference on Neural Information Processing Systems (NeurIPS 2026).
+      <br><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;<b>Abstract:</b> We train image and caption encoders from scratch with a symmetric InfoNCE coupling and vary a single knob, the per-layer credit depth d: how many blocks a local contrastive gradient reaches before a stop-gradient, from strictly per-layer credit (d=1) to backpropagation through the trunk (d=4). At 156M parameters, transfer is a step function of d. Strictly local credit fits the training coupling to the same 0.99 train latent retrieval criterion as the other local arms, yet it transfers only 1.10× held-out category precision@10 over a base rate of 8.1%. One more layer of reach recovers most of backpropagation's lift, and d=3,4 plateau. Across 156M, 330M and 0.70B parameters, we separate the cost of credit reach from the cost of one loss per block against a single global loss. We also find that caption density is the one data-side intervention that moves the coupling, raising lift from 2.26 to 4.35× across three seeds.
+      <br><br>
+      <b>Key findings:</b> One layer of credit reach is the threshold for cross-modal binding; beyond d=2, more reach adds nothing. The residual gap to backpropagation (+0.10 to +0.19 in lift) comes from per-block objectives, not credit truncation. A trunk frozen at random initialization transfers better than one trained under strictly local credit.
+      <br><a href="./alignment_without_binding_neurips2026.pdf" target="_blank" rel="noreferrer noopener">Read the paper (PDF)</a> | <a href="https://neurips.cc/">NeurIPS 2026</a><br></div>
   </div>
   </dd>
 <br>
